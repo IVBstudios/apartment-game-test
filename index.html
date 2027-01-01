@@ -6,7 +6,8 @@
     <title>Unity Web Player | Reality</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  </head>
+    <script src="Build/yr-90c6a2ff6c1ea45709d1a3649fa0341f5f244ca91f3e8d064d39895724d59061.js"></script>
+</head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <div id="unity-fullscreen-container">
@@ -57,12 +58,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WebGL_Release.loader.js";
+      var loaderUrl = buildUrl + "/b4006f430f527919dd3eefc5480d6264.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WebGL_Release.data.unityweb",
-        frameworkUrl: buildUrl + "/WebGL_Release.framework.js.unityweb",
-        codeUrl: buildUrl + "/WebGL_Release.wasm.unityweb",
+        dataUrl: buildUrl + "/afbd5b5c1bea4fb02c7a1e6c7a7ddc1d.data.unityweb",
+        frameworkUrl: buildUrl + "/ba42b9c72da0c62a1e394ff775031dec.framework.js.unityweb",
+        codeUrl: buildUrl + "/3040b8a395041d74a8e0ae21d2e01604.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
@@ -72,7 +73,7 @@
 
         companyName: "Ivan Karatel",
         productName: "Reality",
-        productVersion: "1.0",
+        productVersion: "1.1",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -126,7 +127,7 @@
         const loadingContainer = document.querySelector("#unity-loading-container");
         const progressBarFull = document.querySelector("#unity-progress-bar-full");
 
-        createUnityInstance(canvas, config, (progress) => {
+        window.YarovskPages.run(createUnityInstance, canvas, config, (progress) => {
           if (progress < 1) {
             loadingContainer.style.display = "block";
             progressBarFull.style.width = 100 * progress + "%";

@@ -1,0 +1,3 @@
+*.bin binary
+*.unityweb binary
+*.wasm binary
